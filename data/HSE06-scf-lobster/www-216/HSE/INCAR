@@ -1,0 +1,61 @@
+##################################################################
+system=a-Si
+
+NCORE=16
+KPAR=2
+
+### File Reuse 
+ISTART=1       
+ICHARG=1            
+##################################################################
+
+##Electronic optimization
+ISMEAR=0          #Gaussian Smearing Method
+SIGMA=0.05        #STANDARD DEVIATION FOR GAUSSIAN
+###################################################################
+
+# ionic relaxation
+ISIF=2                 #like default: no volume and shape change only
+IBRION=-1              #no ionic update
+NSW=0                  # Maximum number of ionic steps
+#####################################################################
+
+# ENERGY LIMITs
+ENCUT=540              # cut off energy for plane waves 1.3*ENMAX
+EDIFF=1E-6             # convergence for electronic SC-loop. in eV.
+EDIFFG=-0.01           # convergence for the ionic relaxation loop.
+#####################################################################
+
+## Electronic Density of States
+LORBIT=10             # DOSCAR,PROCAR
+NEDOS=2001            # bins for EDOS
+
+
+# Others
+NBANDS  = 1000
+ISYM=-1              
+
+##### HSE6 CALCULATION ###########################################
+LHFCALC=.TRUE.
+HFSCREEN=0.2
+AEXX=0.25
+TIME=0.4
+LDIAG=.TRUE.
+GGA = PE
+
+# Write Output
+LWAVE=.TRUE.         
+LCHARG=.TRUE.       
+######################################################################################
+
+# Steps for looping
+NELM=150               # maximum number of electronic (SC) steps
+NELMIN=4              # min no of electronic steps
+NELMDL=-10              # delay in SC electronic steps(no of non-SC electronic steps)
+######################################################################################
+
+#Control and system optimization
+PREC=Accurate       # Accurate calculations required
+LREAL= AUTO         # VASP decides
+ALGO=Damped         # Robust for hybrids
+#######################################################################################

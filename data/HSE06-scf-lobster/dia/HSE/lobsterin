@@ -1,0 +1,11 @@
+COHPStartEnergy -15
+COHPEndEnergy 10.5
+!COHPSteps 2001
+!
+basisFunctions Si 3s 3p
+!
+!
+cohpGenerator from 2 to 2.5
+!
+gaussianSmearingWidth 0.05
+!
