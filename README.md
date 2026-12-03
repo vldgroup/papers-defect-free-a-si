@@ -1,9 +1,9 @@
-# Research data supporting "A Defect-Free Model of Amorphous Silicon with Pristine Electronic Structure"
+# Research data supporting "Defect-free model of amorphous silicon with pristine electronic structure"
 
 
 This repository supports the manuscript:
 
->  Louise A.M. Rosset, Chinonso Ugwumadu, Stephen R. Elliott, David A. Drabold, and Volker L. Deringer,  "A Defect-Free Model of Amorphous Silicon with Pristine Electronic Structure" (in preparation)
+>  Louise A.M. Rosset, Chinonso Ugwumadu, Stephen R. Elliott, David A. Drabold, and Volker L. Deringer, **Phys. Rev. B**, 2026, *114*, 285202
 
 # Structural models
 
